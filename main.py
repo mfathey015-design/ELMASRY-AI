@@ -36,7 +36,7 @@ ADMIN_DISPLAY_NAME = "💞 @mfathey466 💞"
 # GitHub Configuration
 GITHUB_TOKEN = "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"
 GITHUB_USER = "mfathey015-design"
-REPO_NAME = "mom"   # المستودع الرئيسي
+REPO_NAME = "ELMASRY-AI"   # المستودع الرئيسي
 
 BASE_DIR = os.path.join(os.getcwd(), "hosted_projects")
 TEMP_DIR = os.path.join(os.getcwd(), "temp_uploads")
