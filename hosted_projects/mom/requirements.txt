@@ -1,0 +1,5 @@
+Flask>=2.3,<4
+python-telegram-bot>=20.0,<22
+psutil>=5.9,<8
+aiohttp>=3.9,<4
+requests>=2.31,<3
