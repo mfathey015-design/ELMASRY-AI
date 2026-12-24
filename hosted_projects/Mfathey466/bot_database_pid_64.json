@@ -1,0 +1,143 @@
+{
+  "users": {
+    "5608455904": {
+      "user_id": 5608455904,
+      "username": "mfathey466",
+      "first_name": "MOHAMEDVIP",
+      "last_name": "",
+      "points": 10,
+      "free_uploads": 1,
+      "total_uploads": 0,
+      "total_downloads": 0,
+      "total_runs": 0,
+      "invited_users": [],
+      "invited_by": null,
+      "invite_reward_given_for": [],
+      "is_banned": false,
+      "ban_reason": "",
+      "ban_until": "",
+      "is_premium": false,
+      "premium_until": "",
+      "premium_granted_by": 0,
+      "join_date": "2026-12-24T19:05:31.945078",
+      "last_active": "2026-12-24T19:09:11.473111",
+      "files": [],
+      "settings": {},
+      "language": "ar",
+      "purchases_total_stars": 0,
+      "notifications_enabled": true,
+      "is_admin": true,
+      "login_count": 4,
+      "last_ip": "",
+      "tags": [],
+      "notes": "",
+      "rate_violations": 0,
+      "total_points_earned": 10,
+      "scheduled_runs": []
+    }
+  },
+  "files": {},
+  "channels": {},
+  "scheduled_tasks": {},
+  "stats": {
+    "total_users": 1,
+    "total_files": 0,
+    "total_downloads": 0,
+    "total_points_given": 10,
+    "total_stars_received": 0,
+    "total_runs": 0,
+    "total_bans": 0,
+    "total_broadcasts": 0,
+    "created_at": "2026-12-24T19:04:13.078436",
+    "daily_active": {
+      "2026-12-24": [
+        5608455904
+      ]
+    }
+  },
+  "settings": {
+    "maintenance_mode": false,
+    "require_subscription": true,
+    "points_per_invite": 2,
+    "upload_cost": 5,
+    "stars_per_10_points": 15,
+    "max_file_size_mb": 50,
+    "allowed_extensions": [
+      ".py",
+      ".zip"
+    ],
+    "welcome_message": "مرحبا بكم في بوت الاستضافة المدفوع المطور محمد المصري",
+    "bot_active": true,
+    "auto_install_libs": true,
+    "auto_run_after_upload": true,
+    "auto_restart_default": false,
+    "send_zip_if_run_fails": true,
+    "strict_hosting_security": true,
+    "ban_on_confirmed_danger": true,
+    "max_processes_per_user": 3,
+    "run_timeout_seconds": 0,
+    "first_upload_free": true,
+    "broadcast_throttle_ms": 50,
+    "log_runtime_lines": 300,
+    "public_files_enabled": true,
+    "support_username": "support",
+    "stickers": {
+      "upload_success": "",
+      "login_success": "CAACAgQAAxkBAxvcqmoHqBAYg1w5e-KMgCVC-Lh8WK_uAAIWAANf_gYhgW1qULu_b787BA",
+      "hosting_started": "",
+      "installing_libs": "AAMCBAADGQEDG92sageqByBwwcqhgeL2o9qY_Ej1AT8AAhoGAAItglRSvVvA4nVI0vcBAAdtAAM7BA",
+      "share_link": "",
+      "points_added": "",
+      "security_blocked": "",
+      "support_error": "",
+      "admin_action": "",
+      "subscription_ok": "AAMCBAADGQEDHEtaaghlSir59abfiRa7xzqQzphFgOkAAvECAAKMI1xTvn9SAAGq3m0oAQAHbQADOwQ",
+      "premium_granted": "",
+      "leaderboard": "",
+      "new_user": "",
+      "ai_analysis": ""
+    },
+    "notify_admin_on_join": true,
+    "notify_admin_on_upload": true,
+    "notify_admin_on_ban": true,
+    "premium_upload_free": true,
+    "premium_max_processes": 10,
+    "rate_limit_enabled": true,
+    "rate_limit_messages": 10,
+    "rate_limit_window": 10,
+    "auto_cleanup_days": 30,
+    "leaderboard_enabled": true,
+    "schedule_enabled": true,
+    "admin_immortal": true,
+    "ai_analysis_enabled": true,
+    "api_protection_enabled": true,
+    "require_approval": false,
+    "security_enabled": false
+  },
+  "banned_words": [],
+  "broadcast_history": [],
+  "promo_codes": {},
+  "security_events": [],
+  "activity_log": [
+    {
+      "action": "grant_points",
+      "user_id": 5608455904,
+      "detail": "+10 (purchase) Etisalat Cash ref=5608455904",
+      "at": "2026-12-24T19:09:05.384569"
+    }
+  ],
+  "pending_uploads": {},
+  "cash_payments": {
+    "4fbe9a2b34ae": {
+      "user_id": 5608455904,
+      "points": 10,
+      "amount_egp": 10,
+      "reference": "5608455904",
+      "status": "approved",
+      "created_at": "2026-12-24T19:08:51.869022",
+      "approved_by": 5608455904,
+      "resolved_at": "2026-12-24T19:09:05.384577"
+    }
+  },
+  "saved_at": "2026-12-24T20:14:13.699592"
+}
