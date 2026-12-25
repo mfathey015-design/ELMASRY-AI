@@ -1,0 +1,12 @@
+2026-12-24 20:58:23,765 | INFO    | PyHostBot_pid_88 | 🚀 بدء تشغيل النسخة pid_88
+2026-12-24 20:58:23,765 | INFO    | PyHostBot_pid_88 | 📂 قاعدة البيانات: bot_database_pid_88.json
+2026-12-24 20:58:23,766 | INFO    | PyHostBot_pid_88 | 📂 مجلد الملفات: hosted_files_pid_88
+2026-12-24 20:58:23,766 | INFO    | PyHostBot_pid_88 | 👑 المطور: @mfathey466
+2026-12-24 20:58:24,382 | INFO    | PyHostBot_pid_88 | 🚀 بدء تشغيل PyHost Pro Ultra [pid_88] v7.0.0-AI-SHIELD ...
+2026-12-24 20:58:25,065 | INFO    | PyHostBot_pid_88 | keep_alive يعمل على المنفذ 8080
+2026-12-24 20:58:26,757 | INFO    | PyHostBot_pid_88 | PyHost Pro Ultra [pid_88] v7.0.0-AI-SHIELD جاهز!
+2026-12-24 20:58:26,839 | INFO    | telegram.ext.Application | Application started
+2026-12-25 03:12:42,388 | ERROR   | PyHostBot_pid_88 | خطأ غير معالج: Bad Gateway
+NoneType: None
+2026-12-25 08:23:36,522 | INFO    | telegram.ext.Application | Application is stopping. This might take a moment.
+2026-12-25 08:23:36,534 | INFO    | telegram.ext.Application | Application.stop() complete
