@@ -1,0 +1,182 @@
+{
+  "users": {
+    "5608455904": {
+      "user_id": 5608455904,
+      "username": "mfathey466",
+      "first_name": "MOHAMEDVIP",
+      "last_name": "",
+      "points": 0,
+      "free_uploads": 1,
+      "total_uploads": 2,
+      "total_downloads": 0,
+      "total_runs": 2,
+      "invited_users": [],
+      "invited_by": null,
+      "invite_reward_given_for": [],
+      "is_banned": false,
+      "ban_reason": "",
+      "ban_until": "",
+      "is_premium": false,
+      "premium_until": "",
+      "premium_granted_by": 0,
+      "join_date": "2026-12-25T08:35:28.546112",
+      "last_active": "2026-12-25T18:14:12.160508",
+      "files": [
+        "1306f89446f9"
+      ],
+      "settings": {},
+      "language": "ar",
+      "purchases_total_stars": 0,
+      "notifications_enabled": true,
+      "is_admin": true,
+      "login_count": 7,
+      "last_ip": "",
+      "tags": [],
+      "notes": "",
+      "rate_violations": 0,
+      "total_points_earned": 0,
+      "scheduled_runs": []
+    }
+  },
+  "files": {
+    "1306f89446f9": {
+      "file_id": "1306f89446f9",
+      "file_name": "mohamedhost_FIXED.zip",
+      "owner_id": 5608455904,
+      "upload_date": "2026-12-25T17:52:41.868151",
+      "size": 11722,
+      "downloads": 0,
+      "libraries": [
+        "aiohttp",
+        "python-telegram-bot[job-queue]"
+      ],
+      "is_active": true,
+      "description": "",
+      "category": "general",
+      "process_id": null,
+      "run_count": 1,
+      "last_run": "2026-12-25T17:53:09.075374",
+      "last_stop": "",
+      "auto_restart": false,
+      "is_public": false,
+      "install_log": "Defaulting to user installation because normal site-packages is not writeable\nLooking in indexes: http://172.18.0.1:5000/index/\nRequirement already satisfied: aiohttp in /home/container/.local/lib/python3.11/site-packages (3.14.5)\nRequirement already satisfied: python-telegram-bot[job-queue] in /home/container/.local/lib/python3.11/site-packages (22.8)\nRequirement already satisfied: aiohappyeyeballs>=2.5.0 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (2.7.1)\nRequirement already satisfied: aiosignal>=1.4.0 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (1.4.0)\nRequirement already satisfied: attrs>=17.3.0 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (26.1.0)\nRequirement already satisfied: frozenlist>=1.1.1 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (1.8.0)\nRequirement already satisfied: multidict<8.0,>=4.5 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (7.2.1)\nRequirement already satisfied: propcache>=0.2.0 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (0.5.4)\nRequirement already satisfied: typing_extensions>=4.4 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (4.16.0)\nRequirement already satisfied: yarl<2.0,>=1.25.1 in /home/container/.local/lib/python3.11/site-packages (from aiohttp) (1.25.1)\nRequirement already satisfied: httpx<0.29,>=0.27 in /home/container/.local/lib/python3.11/site-packages (from python-telegram-bot[job-queue]) (0.28.1)\nRequirement already satisfied: apscheduler<3.12.0,>=3.10.4 in /home/container/.local/lib/python3.11/site-packages (from python-telegram-bot[job-queue]) (3.11.3)\nRequirement already satisfied: tzlocal>=3.0 in /home/container/.local/lib/python3.11/site-packages (from apscheduler<3.12.0,>=3.10.4->python-telegram-bot[job-queue]) (5.4.5)\nRequirement already satisfied: anyio in /home/container/.local/lib/python3.11/site-packages (from httpx<0.29,>=0.27->python-telegram-bot[job-queue]) (4.16.0)\nRequirement already satisfied: certifi in /home/container/.local/lib/python3.11/site-packages (from httpx<0.29,>=0.27->python-telegram-bot[job-queue]) (2026.11.20)\nRequirement already satisfied: httpcore==1.* in /home/container/.local/lib/python3.11/site-packages (from httpx<0.29,>=0.27->python-telegram-bot[job-queue]) (1.0.9)\nRequirement already satisfied: idna in /home/container/.local/lib/python3.11/site-packages (from httpx<0.29,>=0.27->python-telegram-bot[job-queue]) (3.20)\nRequirement already satisfied: h11>=0.16 in /home/container/.local/lib/python3.11/site-packages (from httpcore==1.*->httpx<0.29,>=0.27->python-telegram-bot[job-queue]) (0.16.0)\n\n",
+      "runtime_log": "",
+      "stored_path": "hosted_files_pid_110/1306f89446f9/mohamedhost_FIXED.zip",
+      "entry_file": "main.py",
+      "is_zip": true,
+      "tags": [],
+      "version": 1,
+      "start_time": "2026-12-25T17:53:09.075412",
+      "total_runtime_seconds": 0,
+      "ai_analysis": "",
+      "pending_approval": false,
+      "approval_status": "approved",
+      "hosting_days": 1,
+      "expires_at": ""
+    }
+  },
+  "channels": {},
+  "scheduled_tasks": {},
+  "stats": {
+    "total_users": 1,
+    "total_files": 1,
+    "total_downloads": 0,
+    "total_points_given": 0,
+    "total_stars_received": 0,
+    "total_runs": 2,
+    "total_bans": 0,
+    "total_broadcasts": 0,
+    "created_at": "2026-12-25T08:35:19.267951",
+    "daily_active": {
+      "2026-12-25": [
+        5608455904
+      ]
+    }
+  },
+  "settings": {
+    "maintenance_mode": false,
+    "require_subscription": true,
+    "points_per_invite": 2,
+    "upload_cost": 5,
+    "stars_per_10_points": 15,
+    "max_file_size_mb": 50,
+    "allowed_extensions": [
+      ".py",
+      ".zip"
+    ],
+    "welcome_message": "مرحبا بكم في بوت الاستضافة المدفوع المطور محمد المصري",
+    "bot_active": true,
+    "auto_install_libs": true,
+    "auto_run_after_upload": true,
+    "auto_restart_default": false,
+    "send_zip_if_run_fails": true,
+    "strict_hosting_security": true,
+    "ban_on_confirmed_danger": true,
+    "max_processes_per_user": 3,
+    "run_timeout_seconds": 0,
+    "first_upload_free": true,
+    "broadcast_throttle_ms": 50,
+    "log_runtime_lines": 300,
+    "public_files_enabled": true,
+    "support_username": "support",
+    "stickers": {
+      "upload_success": "",
+      "login_success": "CAACAgQAAxkBAxvcqmoHqBAYg1w5e-KMgCVC-Lh8WK_uAAIWAANf_gYhgW1qULu_b787BA",
+      "hosting_started": "",
+      "installing_libs": "AAMCBAADGQEDG92sageqByBwwcqhgeL2o9qY_Ej1AT8AAhoGAAItglRSvVvA4nVI0vcBAAdtAAM7BA",
+      "share_link": "",
+      "points_added": "",
+      "security_blocked": "",
+      "support_error": "",
+      "admin_action": "",
+      "subscription_ok": "AAMCBAADGQEDHEtaaghlSir59abfiRa7xzqQzphFgOkAAvECAAKMI1xTvn9SAAGq3m0oAQAHbQADOwQ",
+      "premium_granted": "",
+      "leaderboard": "",
+      "new_user": "",
+      "ai_analysis": ""
+    },
+    "notify_admin_on_join": true,
+    "notify_admin_on_upload": true,
+    "notify_admin_on_ban": true,
+    "premium_upload_free": true,
+    "premium_max_processes": 10,
+    "rate_limit_enabled": true,
+    "rate_limit_messages": 10,
+    "rate_limit_window": 10,
+    "auto_cleanup_days": 30,
+    "leaderboard_enabled": true,
+    "schedule_enabled": true,
+    "admin_immortal": true,
+    "ai_analysis_enabled": true,
+    "api_protection_enabled": true,
+    "require_approval": true,
+    "security_enabled": false
+  },
+  "banned_words": [],
+  "broadcast_history": [],
+  "promo_codes": {},
+  "security_events": [],
+  "activity_log": [
+    {
+      "action": "upload",
+      "user_id": 5608455904,
+      "detail": "mohamedhost.zip",
+      "at": "2026-12-25T17:41:58.574460"
+    },
+    {
+      "action": "delete_file",
+      "user_id": 5608455904,
+      "detail": "mohamedhost.zip",
+      "at": "2026-12-25T17:45:45.555627"
+    },
+    {
+      "action": "upload",
+      "user_id": 5608455904,
+      "detail": "mohamedhost_FIXED.zip",
+      "at": "2026-12-25T17:53:09.574468"
+    }
+  ],
+  "pending_uploads": {},
+  "cash_payments": {},
+  "saved_at": "2026-12-26T13:45:19.786051"
+}
